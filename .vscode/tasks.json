@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Anomaly Detectors Test",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"test_detectors.py"
+			],
+			"group": "build",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
