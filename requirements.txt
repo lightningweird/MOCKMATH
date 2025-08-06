@@ -1,0 +1,7 @@
+# Mock Anomaly Detectors - No external dependencies required
+# This project uses only Python standard library modules
+
+# Optional: For development and testing
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
